@@ -1,0 +1,73 @@
+<!-- Hero Illustration: Insured United Shield Emblem -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 560" width="480" height="560">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0A1628"/>
+      <stop offset="50%" style="stop-color:#132844"/>
+      <stop offset="100%" style="stop-color:#1E3A5F"/>
+    </linearGradient>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:rgba(201,168,76,.3)"/>
+      <stop offset="50%" style="stop-color:rgba(201,168,76,.15)"/>
+      <stop offset="100%" style="stop-color:rgba(201,168,76,.05)"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#C9A84C"/>
+      <stop offset="100%" style="stop-color:#d4b75e"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background circle -->
+  <circle cx="240" cy="280" r="230" fill="url(#bgGrad)" stroke="rgba(201,168,76,.15)" stroke-width="1"/>
+
+  <!-- Outer decorative rings -->
+  <circle cx="240" cy="280" r="205" fill="none" stroke="rgba(201,168,76,.12)" stroke-width="1" stroke-dasharray="8 6"/>
+  <circle cx="240" cy="280" r="185" fill="none" stroke="rgba(201,168,76,.08)" stroke-width="1"/>
+
+  <!-- Shield shape -->
+  <path d="M240 100 L375 160 Q392 167 392 183 L392 295 Q392 375 240 458 Q88 375 88 295 L88 183 Q88 167 105 160 Z"
+        fill="url(#shieldGrad)" stroke="url(#goldGrad)" stroke-width="2.5" filter="url(#glow)"/>
+
+  <!-- Inner shield border -->
+  <path d="M240 120 L358 175 Q370 180 370 192 L370 292 Q370 360 240 435 Q110 360 110 292 L110 192 Q110 180 122 175 Z"
+        fill="none" stroke="rgba(201,168,76,.2)" stroke-width="1"/>
+
+  <!-- Cross lines for compass effect -->
+  <line x1="240" y1="140" x2="240" y2="430" stroke="rgba(201,168,76,.08)" stroke-width="1"/>
+  <line x1="145" y1="270" x2="335" y2="270" stroke="rgba(201,168,76,.08)" stroke-width="1"/>
+
+  <!-- Radiating lines from center -->
+  <g opacity=".1">
+    <line x1="240" y1="270" x2="180" y2="150" stroke="#C9A84C" stroke-width="1"/>
+    <line x1="240" y1="270" x2="300" y2="150" stroke="#C9A84C" stroke-width="1"/>
+    <line x1="240" y1="270" x2="160" y2="390" stroke="#C9A84C" stroke-width="1"/>
+    <line x1="240" y1="270" x2="320" y2="390" stroke="#C9A84C" stroke-width="1"/>
+    <line x1="240" y1="270" x2="240" y2="445" stroke="#C9A84C" stroke-width="1"/>
+    <line x1="240" y1="270" x2="240" y2="110" stroke="#C9A84C" stroke-width="1"/>
+  </g>
+
+  <!-- Decorative dots on shield vertices -->
+  <circle cx="240" cy="135" r="3" fill="#C9A84C" opacity=".6"/>
+  <circle cx="240" cy="425" r="3" fill="#C9A84C" opacity=".6"/>
+  <circle cx="148" cy="270" r="3" fill="#C9A84C" opacity=".6"/>
+  <circle cx="332" cy="270" r="3" fill="#C9A84C" opacity=".6"/>
+
+  <!-- Central checkmark / verification mark -->
+  <path d="M195 290 L222 317 L295 235" fill="none" stroke="#C9A84C" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)" opacity=".85"/>
+
+  <!-- Top text arc: SINCE 1997 -->
+  <path id="topArc" d="M160 175 A160 160 0 0 1 320 175" fill="none"/>
+  <text font-family="'Inter', system-ui, sans-serif" font-size="11" font-weight="700" fill="#C9A84C" letter-spacing=".2em">
+    <textPath href="#topArc" startOffset="50%" text-anchor="middle">SINCE 1997</textPath>
+  </text>
+
+  <!-- Bottom arc text -->
+  <path id="bottomArc" d="M165 400 A160 160 0 0 0 315 400" fill="none"/>
+  <text font-family="'Inter', system-ui, sans-serif" font-size="9.5" font-weight="600" fill="rgba(201,168,76,.5)" letter-spacing=".15em">
+    <textPath href="#bottomArc" startOffset="50%" text-anchor="middle">CERTIFIED INSURANCE INTERMEDIARY</textPath>
+  </text>
+</svg>

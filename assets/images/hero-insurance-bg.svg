@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 800" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a1628"/>
+      <stop offset="50%" stop-color="#132d4f"/>
+      <stop offset="100%" stop-color="#1a3a5c"/>
+    </linearGradient>
+    <radialGradient id="goldGlow" cx="70%" cy="40%">
+      <stop offset="0%" stop-color="#C9A84C" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#C9A84C" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1920" height="800" fill="url(#bgGrad)"/>
+  <rect width="1920" height="800" fill="url(#goldGlow)"/>
+  
+  <!-- Shield emblem -->
+  <g transform="translate(1400,300)" opacity="0.15">
+    <path d="M60-120 L120-70 v120 c0 80-60 120-60 120 s-60-40-60-120 V-70 Z" fill="none" stroke="#C9A84C" stroke-width="3"/>
+    <path d="M35-40 L55-20 L90-55" fill="none" stroke="#C9A84C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  
+  <!-- Concentric circles -->
+  <circle cx="1400" cy="320" r="200" fill="none" stroke="#C9A84C" stroke-width="1" opacity="0.08"/>
+  <circle cx="1400" cy="320" r="260" fill="none" stroke="#C9A84C" stroke-width="0.8" opacity="0.05"/>
+  
+  <!-- Abstract buildings -->
+  <rect x="1600" y="520" width="80" height="280" fill="#C9A84C" opacity="0.03" rx="4"/>
+  <rect x="1700" y="480" width="60" height="320" fill="#C9A84C" opacity="0.025" rx="4"/>
+  <rect x="1780" y="500" width="70" height="300" fill="#C9A84C" opacity="0.03" rx="4"/>
+</svg>
